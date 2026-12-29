@@ -18,7 +18,7 @@ On Ubuntu 24.04, Ubuntu 26.04 or Debian 13 (64-bit PCs):
 
     sudo apt install stillo-backup
 
-[Stillo Linux](https://github.com/0xhashit/stillo-linux) comes with it. Set it up in Settings > Backup.
+[Stillo Linux](https://github.com/stillo-org/stillo-linux) comes with it. Set it up in Settings > Backup.
 
 ## Build from source
 
@@ -31,4 +31,4 @@ Needs `restic`, `rsync`, GTK 3, json-glib and libsecret, and the `stillo` deskto
 
 Apache-2.0, see [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
-Part of [Stillo](https://github.com/0xhashit/stillo-desktop). The sources sit at `src/backup` and `data/backup`, the same paths as in the full Stillo tree, so `stillo-linux/tools/assemble-tree` can lay every repository back into one tree.
+Part of [Stillo](https://github.com/stillo-org/stillo-desktop). The sources sit at `src/backup` and `data/backup`, the same paths as in the full Stillo tree, so `stillo-linux/tools/assemble-tree` can lay every repository back into one tree.
